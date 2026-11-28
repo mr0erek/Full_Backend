@@ -1,0 +1,14 @@
+Quick recap
+src dir. is used to create server with the file name app.js with APIs endpoint logic
+file server.js is used to start the actual server
+In this we get to know how APIs work with backend via RESTful HTTP Methods
+app.post, app.get, app.delete, app.patch ... eg:
+app.post("/notes", (req, res) => { /notes is a api endpoint
+});
+We also get to know the express need to call Methods like app.express.json() to parse the output into json before calling APIs
+also how req.body.<json_parameter_key> eg: const title = req.body.title 
+delete notes[index] 
+/notes/:index to pretend index as a variable. eg: GET /notes/1 
+
+module.exports = app; at ./src/app.js
+const app = require("./src/app.js");

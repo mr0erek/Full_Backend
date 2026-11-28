@@ -1,0 +1,3 @@
+npm package : cat-me 
+package-lock.json indicates overall recursive packages needed to be install kind of package's package
+package.json indicates actual packages needed required
